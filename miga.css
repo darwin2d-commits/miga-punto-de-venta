@@ -1,0 +1,87 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{font:16px/1.4 "Segoe UI",sans-serif;color:#42291f;background:#fbf6ed}
+body,h1,h2,ul{margin:0}
+button,input,select{font:inherit;border:1px solid #e3d8c8;border-radius:12px;background:#fffdf8;color:inherit;padding:10px 16px}
+button{cursor:pointer;font-weight:600}
+button:enabled:hover{border-color:#9d4e2b;background:#ffebce;color:#533223}
+button:disabled{cursor:default;opacity:.55}
+:focus-visible{outline:3px solid #008094;outline-offset:3px}
+header{background:#45291f;color:#fffaed}
+.contenedor{width:94%;max-width:1260px;margin:auto}
+.linea,.marca,nav,#filtros{display:flex;align-items:center;gap:10px}
+.linea{justify-content:space-between}
+header .linea{height:80px;justify-content:flex-start;gap:42px}
+.marca{font:bold 2.3rem/1 Georgia,serif;letter-spacing:-.055em}
+.nota{margin-left:auto;font-size:.9rem;color:#f2d6b5}
+nav button{border:none;background:transparent;font-weight:500;padding-inline:24px}
+nav [aria-pressed=true]{background:#6a4433;color:#fff8ee}
+#caja{display:grid;grid-template-columns:1fr minmax(340px,32%);gap:34px;align-items:start}
+main.contenedor{padding:18px 0 40px}
+h1,h2{font:bold 2.7rem/1.2 Georgia,serif;letter-spacing:-.04em}
+h2{font-size:1.8rem}
+#reponer,#vaciar,#filtros button{font-size:.9rem}
+#filtros{margin:22px 0;flex-wrap:wrap}
+#filtros button{border-radius:36px;padding:9px 18px}
+#filtros [aria-pressed=true],.oscuro{background:#45291f;color:white}
+#productos{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.tarjeta{display:grid;grid-template-columns:auto auto;align-items:center;gap:5px 2px;text-align:left;padding:12px 12px 16px;background:#fff;border-radius:18px}
+.tarjeta:enabled:hover{background:#fffdfa;box-shadow:0 6px 16px #66301215}
+.tarjeta strong{grid-column:1/-1;line-height:1.2;margin-top:8px}
+.tarjeta span:not(.arte){color:#ad451e;font-weight:700}
+.tarjeta small{font-size:.8rem;text-align:right}
+small{display:block;font-weight:400;color:#786659}
+.arte{height:100px;grid-column:1/-1;display:grid;place-items:center;border-radius:10px;background:#faecd1;overflow:hidden}
+.arte i{position:relative;display:block;box-shadow:inset -5px -7px 0 #85361235,0 7px 0 #692c1115;width:94px;height:59px;border-radius:54% 54% 38% 38% / 70% 70% 35% 35%;transform:rotate(-12deg);background:repeating-linear-gradient(115deg,transparent 0 13px,#ffdd99 14px 19px,transparent 20px 23px) 50% 0/65% 64% no-repeat,linear-gradient(#bf5b26,#ffbb56)}
+.forma2{background:#f4e2cd}.forma2 i{width:118px;height:34px;border-radius:50% 50% 44% 41%;transform:rotate(-25deg)}
+.forma3{background:#f9e4bd}.forma3 i{width:65px;height:66px;border:7px solid #bb5d31;border-radius:22px 22px 12px 12px;box-shadow:6px 5px #9f4826,12px 10px #d27c39;background:#ffda92;transform:rotate(10deg)}
+.forma4{background:#ffebd9}.forma4 i{width:110px;height:70px;border-radius:55% 55% 18% 18% / 80% 80% 12% 12%;background:repeating-conic-gradient(from 230deg at 50% 95%,#b96020 0deg,#ffb243 15deg,#ffda79 18deg,#b96020 21deg);clip-path:polygon(0 0,100% 0,100% 100%,77% 75%,50% 65%,23% 75%,0 100%)}
+.forma5{background:#f6dbcb}.forma5 i,.forma6 i{width:76px;height:76px;border-radius:50%;background:repeating-radial-gradient(#b45121 0 4px,#ffbe76 5px 10px)}
+.forma6{background:#f1ded0}.forma6 i{background:radial-gradient(circle,#f7ba72 3px,transparent 4px) 2px 5px/22px 21px,#88412a}
+.forma7,.forma8,.forma9{background:#e3ece2}
+.forma7 i,.forma8 i,.forma9 i{width:68px;height:68px;border-radius:50%;border:7px solid white;background:#6c3920;box-shadow:inset 0 0 0 4px #bb7748,0 4px 0 #523d2f25;transform:rotate(18deg)}
+.forma7 i:before,.forma8 i:before{content:"";position:absolute;right:-22px;top:20px;width:18px;height:14px;border-radius:6px;background:white}
+.forma8{background:#eee6d5}.forma8 i{background:radial-gradient(ellipse at 39% 50%,#ffecbd 0 17%,transparent 18%),radial-gradient(ellipse at 61% 50%,#ffecbd 0 17%,transparent 18%),#c07842}
+.forma9{background:#e2edd1}.forma9 i{background:#f6e878;box-shadow:inset 0 0 0 3px #bfd26a,0 4px #52692d35}
+.forma9 i:after{content:"";position:absolute;top:-13px;right:-7px;width:35px;height:35px;border-radius:50%;background:repeating-conic-gradient(#bcdb55 0 40deg,#fff6b5 41deg 45deg);border:3px solid #799238}
+aside,dialog{border:1px solid #e8decd;padding:24px;border-radius:22px;background:white;color:inherit;box-shadow:0 6px 26px #56280808}
+ul{padding:0;list-style:none;margin:20px 0}
+li{padding:16px 0;border-top:1px solid #ede4d5}
+li button{padding:4px;width:29px;height:33px}
+li div{flex:1;font-weight:600}
+.vacio{display:grid;text-align:center;place-content:center;gap:8px;font-size:.95rem;color:#786659;min-height:215px}
+.vacio strong{font:1.35rem Georgia,serif;color:#45291f}
+.total{font-weight:600;font-size:1.2rem;padding:18px 0 24px;border-top:2px dashed #e3d8ca}
+.total strong{font-size:1.95rem;letter-spacing:-.05em}
+label{display:block;font-size:.9rem;font-weight:600}
+.monto{margin:8px 0 14px}
+input,select{width:100%;min-width:0}
+.principal{width:100%;padding:16px;margin:24px 0 10px;background:#a83e18;color:white}
+form small{text-align:center}
+dialog{width:min(92%,426px)}
+dialog::backdrop{background:#381c1088}
+dialog label{margin:20px 0}
+dialog label *{margin-top:6px}
+#comprobante{padding-bottom:14px}
+#comprobante h2{margin-top:12px}
+#sumas{padding-top:14px;border-top:1px dashed #593722}
+#operaciones{margin-top:22px}
+#operaciones button{width:100%;margin:8px 0;flex-wrap:wrap}
+[role=alert],#anular{color:#a52c1e}
+@media(max-width:1000px){
+ #productos{grid-template-columns:1fr 1fr}#caja{gap:18px}
+}
+@media(max-width:760px){
+ #caja{display:block}.nota{display:none}header .linea{justify-content:space-between;gap:5px}
+ nav button{padding-inline:12px}.marca{font-size:1.9rem}
+ h1{font-size:2rem}#productos{gap:9px}
+ #filtros{gap:5px}#filtros button{padding:8px 11px}.tarjeta{padding:8px;font-size:.91rem}
+ .arte{height:80px}.arte i{scale:.85}aside{margin-top:20px;padding:16px}
+ .tarjeta small{font-size:.73rem}.vacio{min-height:100px}
+}
+@media print{
+ body,dialog{background:white}
+ header,main.contenedor,dialog>.linea,dialog>p{display:none}
+ dialog[open]{display:block;position:static;max-height:none;border:none;box-shadow:none;margin:0 auto;padding:0}
+ dialog::backdrop{background:none}
+}

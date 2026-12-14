@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miga · Caja de panadería</title>
+  <link href="miga.css" rel="stylesheet">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header><div class="contenedor linea">
+    <div class="marca">
+      <svg width="42" height="36" aria-hidden="true" viewBox="0 0 44 36"><path d="M4 17Q-5 0 22 0T40 17v14q0 4-5 4H9q-5 0-5-4Z" fill="#f5b765"/><path d="m14 9-4 8m13-8-4 8m13-8-4 8" stroke="#6e3423" stroke-width="3" stroke-linecap="round"/></svg>
+      Miga
+    </div>
+    <nav aria-label="Menú"><button id="tienda" aria-pressed="true">Caja</button><button id="historial" aria-pressed="false">Ventas</button></nav>
+    <span class="nota">Panadería · Demo local</span>
+  </div></header>
+  <main class="contenedor">
+    <p id="mensaje" role="alert"></p>
+    <div id="caja">
+      <section>
+        <div class="linea">
+          <h1>Mostrador</h1>
+          <button id="reponer">+ Reponer stock</button>
+        </div>
+        <div id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+        <div id="productos"></div>
+      </section>
+      <aside>
+        <div class="linea"><h2>Pedido actual</h2><button id="vaciar">Vaciar</button></div>
+        <ul id="carrito"></ul>
+        <div class="linea total"><span>Total</span><strong id="total" aria-live="polite">$0.00</strong></div>
+        <form id="cobro">
+          <label for="efectivo">Efectivo recibido (USD)</label>
+          <div class="linea monto">
+            <input id="efectivo" placeholder="0.00" inputmode="decimal" required maxlength="10">
+            <button type="button" id="exacto">Exacto</button>
+          </div>
+          <div class="linea"><span>Cambio</span><strong id="cambio">—</strong></div>
+          <button id="registrar" class="principal" disabled>Registrar venta</button>
+          <small>Simulación de pago en efectivo</small>
+        </form>
+      </aside>
+    </div>
+    <section id="ventas" hidden>
+      <h1>Últimas ventas</h1><p>Selecciona un recibo para imprimirlo o anular la venta. Se muestran hasta 100 operaciones.</p>
+      <div id="operaciones"></div>
+    </section>
+  </main>
+  <dialog id="detalle" aria-labelledby="numero">
+    <div id="comprobante">
+      <small>MIGA · PANADERÍA</small>
+      <h2 id="numero"></h2>
+      <p id="fecha"></p>
+      <ul id="lineas"></ul>
+      <div id="sumas"></div>
+      <p id="estado"></p>
+      <small>Demostración sin valor fiscal</small>
+    </div>
+    <p role="alert" id="errorVenta"></p>
+    <div class="linea"><button id="anular">Anular</button><button id="imprimir">Imprimir</button><button class="oscuro" id="cerrar">Cerrar</button></div>
+  </dialog>
+  <dialog id="reposicion" aria-labelledby="alta"><form id="entrada">
+    <h2 id="alta">Reponer stock</h2>
+    <label>Producto<select id="producto"></select></label>
+    <label>Unidades<input type="number" id="cantidad" min="1" max="999" required value="1"></label>
+    <p role="alert" id="errorStock"></p>
+    <div class="linea"><button type="button" id="cancelar">Cancelar</button><button class="oscuro">Añadir</button></div>
+  </form></dialog>
+</body>
+</html>
